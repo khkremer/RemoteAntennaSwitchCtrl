@@ -31,7 +31,7 @@ The button input uses an internal pull-down resistor; connect the button between
 
 ### Physical Button
 
-Pressing the button cycles through antennas in order (1 → 2 → 3 → 1). The board powers up with Antenna 1 selected.
+Pressing the button cycles through antennas in order (1 → 2 → 3 → All off → 1). The board powers up with Antenna 1 selected.
 
 ### USB Serial Control
 
